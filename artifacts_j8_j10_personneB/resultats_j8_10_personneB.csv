@@ -1,0 +1,4 @@
+model,cv_best_f1_macro,test_precision_macro,test_recall_macro,test_f1_macro,grid_fit_time_s,test_inf_time_s,best_params
+decision_tree,0.8926,0.8562,0.9011,0.8752,219.13,0.02,"{""clf__max_depth"": null, ""clf__min_samples_leaf"": 1}"
+mlp,0.7749,0.8058,0.7667,0.745,905.02,0.117,"{""clf__alpha"": 0.0001, ""clf__hidden_layer_sizes"": [256, 128]}"
+logreg,0.0737,0.0932,0.3621,0.067,519.53,0.0106,"{""clf__C"": 10.0}"

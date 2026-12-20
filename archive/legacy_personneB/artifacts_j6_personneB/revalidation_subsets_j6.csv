@@ -1,0 +1,6 @@
+subset,n_features,precision_macro,recall_macro,f1_macro,train_time_s
+ref_all_78_j4_j5,78,0.9297,0.9269,0.9258,22.38
+top_rfe_25,25,0.9111,0.9186,0.9111,16.51
+consensus_20,20,0.9033,0.9325,0.9025,13.07
+consensus_dedup,13,0.8984,0.9274,0.8962,10.22
+top_mi_25,25,0.899,0.9103,0.8933,18.87

@@ -1,0 +1,35 @@
+{
+  "strategy_mode": "single_unified_set",
+  "selected_profile": "intersection_A_RFE25",
+  "n_features": 18,
+  "selected_features": [
+    "Packet Length Mean",
+    "Packet Length Variance",
+    "Packet Length Std",
+    "Total Length of Bwd Packets",
+    "Total Length of Fwd Packets",
+    "Bwd Packet Length Mean",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "Max Packet Length",
+    "Bwd Packet Length Max",
+    "Fwd Packet Length Max",
+    "Destination Port",
+    "Fwd Header Length",
+    "Flow Packets/s",
+    "Bwd Header Length",
+    "Bwd Packet Length Std",
+    "Fwd IAT Std",
+    "Fwd IAT Min"
+  ],
+  "ablation_baseline": "variables_A_41",
+  "rejected_candidate": "proposition_J7",
+  "conflicts_consensus_20_vs_A_retired": [
+    "Average Packet Size",
+    "Avg Bwd Segment Size",
+    "Fwd IAT Max",
+    "Subflow Bwd Bytes",
+    "Subflow Fwd Bytes"
+  ],
+  "justification": "Meilleur compromis F1-macro (0.9188 vs 0.9249 sur 41 features), meilleur recall-macro (0.9301) et ~42% de temps d'entraînement en moins (12.58s vs 21.72s). proposition_J7 est écartée (F1-macro 0.8776)."
+}
