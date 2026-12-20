@@ -1,0 +1,3 @@
+model,cv_best_f1_macro,test_f1_macro,precision_macro,recall_macro,inference_time_s,best_params
+random_forest,0.8918,0.8718,0.8932,0.8573,0.92,"{""model__n_estimators"": 200, ""model__min_samples_leaf"": 1, ""model__max_features"": 0.5, ""model__max_depth"": 40}"
+xgboost,0.9138,0.9035,0.8941,0.9166,0.871,"{""model__subsample"": 0.8, ""model__n_estimators"": 200, ""model__max_depth"": 6, ""model__learning_rate"": 0.2}"
