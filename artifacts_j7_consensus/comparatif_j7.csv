@@ -1,5 +1,0 @@
-candidate,n_features,precision_macro,recall_macro,f1_macro,train_time_s
-variables_A_41,41,0.9265,0.9256,0.9249,21.72
-intersection_A_RFE25,18,0.917,0.9301,0.9188,12.58
-top_rfe_25_B,25,0.9111,0.9186,0.9111,16.7
-proposition_J7,19,0.8727,0.9041,0.8776,12.75
