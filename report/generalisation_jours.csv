@@ -1,0 +1,3 @@
+protocole,f1_macro,attaques_manquées,% manquées,fausses_alertes,% fausses alertes
+Aléatoire (référence),0.9436,5,0.1,25,0.113
+"Trafic normal : apprentissage lun-mer, test jeu-ven",0.834,4,0.08,828,1.945

@@ -1,0 +1,9 @@
+famille inconnue,lignes,détectée comme attaque (%),fausses alertes BENIGN (%),classes prédites
+Force brute (FTP/SSH),563,20.6,0.113,"BENIGN (447), DoS slowloris (112)"
+DoS,9999,2.4,0.077,"BENIGN (9757), Web Attack - Sql Injection (104)"
+DDoS,6401,16.9,0.095,"BENIGN (5322), DoS Hulk (1079)"
+PortScan,7585,0.4,0.063,"BENIGN (7555), SSH-Patator (11)"
+Attaques web,129,14.0,0.113,"BENIGN (111), DoS GoldenEye (7)"
+Bot,97,0.0,0.086,BENIGN (97)
+Infiltration,36,0.0,0.113,BENIGN (36)
+Heartbleed,11,100.0,0.108,Infiltration (11)

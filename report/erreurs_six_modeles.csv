@@ -1,0 +1,7 @@
+modele,erreurs,attaques_manquees,fausses_alertes,attaque_vers_autre
+xgboost,54,8,30,16
+random_forest,55,25,17,13
+dt_capped,90,31,37,22
+mlp_nosmote,119,39,60,20
+mlp_smote_fast,213,8,186,19
+logreg_signedlog,222,121,79,22
