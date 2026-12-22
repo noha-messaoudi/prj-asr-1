@@ -1,0 +1,28 @@
+{
+  "n_samples": 40770,
+  "n_features_aligned": 38,
+  "extra_cols_dropped": 31,
+  "sha256_match_expected": false,
+  "x_train_present": false,
+  "duplicates_x_aligned": 1,
+  "label_conflicts": 0,
+  "suspect_top_corr": {
+    "Min Packet Length": 0.25329780791020945,
+    "Fwd IAT Std": 0.22636007996459295,
+    "Bwd Packet Length Min": 0.22461927912212434,
+    "Idle Mean": 0.20793367892480003,
+    "Flow IAT Max": 0.20255241115991018
+  },
+  "models": {
+    "RF_A": {
+      "accuracy": 0.9991,
+      "f1_macro": 0.9206,
+      "f1_ref": 0.8718
+    },
+    "XGB_A": {
+      "accuracy": 0.9987,
+      "f1_macro": 0.9338,
+      "f1_ref": 0.9035
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "run_tag": "sample_5pct_plus_rare",
+  "source_rows_clean": 141554,
+  "n_features": 78,
+  "rare_classes_excluded_lt2": [],
+  "train_shape": [
+    113243,
+    78
+  ],
+  "test_shape": [
+    28311,
+    78
+  ],
+  "train_rus_shape": [
+    21695,
+    78
+  ],
+  "train_smote_shape": [
+    114370,
+    78
+  ],
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack � Brute Force",
+    "Web Attack � Sql Injection",
+    "Web Attack � XSS"
+  ],
+  "best_strategy": "smote_rf",
+  "results": [
+    {
+      "strategie": "baseline_rf",
+      "train_rows": 113243,
+      "n_features": 78,
+      "precision_macro": 0.9228,
+      "recall_macro": 0.9138,
+      "f1_macro": 0.917,
+      "train_time_s": 20.94
+    },
+    {
+      "strategie": "class_weight_balanced",
+      "train_rows": 113243,
+      "n_features": 78,
+      "precision_macro": 0.8865,
+      "recall_macro": 0.9246,
+      "f1_macro": 0.9027,
+      "train_time_s": 6.92
+    },
+    {
+      "strategie": "rus_rf",
+      "train_rows": 21695,
+      "n_features": 78,
+      "precision_macro": 0.8907,
+      "recall_macro": 0.9432,
+      "f1_macro": 0.9086,
+      "train_time_s": 2.33
+    },
+    {
+      "strategie": "smote_rf",
+      "train_rows": 114370,
+      "n_features": 78,
+      "precision_macro": 0.9297,
+      "recall_macro": 0.9269,
+      "f1_macro": 0.9258,
+      "train_time_s": 22.38
+    }
+  ]
+}

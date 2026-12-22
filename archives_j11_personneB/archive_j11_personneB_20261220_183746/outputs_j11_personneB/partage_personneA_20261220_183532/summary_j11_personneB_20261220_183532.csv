@@ -1,0 +1,5 @@
+model,variant,cv_f1_macro,cv_status,test_rows,test_f1_macro,test_prec_macro,test_rec_macro,inference_time_s,fpr_macro
+dt_capped,rattrapage_j11,0.8747,OK,27173,0.8607,0.8501,0.8787,0.0899,0.000565
+mlp_nosmote,rattrapage_j11,0.7187,OK,27173,0.7139,0.7191,0.7142,0.1755,0.000729
+mlp_smote_fast,rattrapage_j11,,EXCLU_CLASSEMENT_CV_NAN,27173,0.8031,0.7703,0.9102,0.1723,0.000619
+logreg_signedlog,rattrapage_j11,0.7465,OK,27173,0.6916,0.7287,0.6719,0.1283,0.001886

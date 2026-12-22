@@ -1,0 +1,6 @@
+Modèle,Périmètre,F1_macro,Inf_s
+XGB_A,38 feat (X_test_aligned),0.9338,
+RF_A,38 feat (X_test_aligned),0.9206,
+DT_B (J8-10),18 feat (rapport B),0.8752,0.02
+MLP_B (J8-10),18 feat (rapport B),0.745,0.117
+LogReg_B (J8-10),18 feat (rapport B),0.067,0.0106

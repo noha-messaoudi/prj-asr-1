@@ -1,0 +1,26 @@
+{
+  "timestamp": "20261220_180750",
+  "role": "Personne B (J11)",
+  "test_sha256": "d37c9fa9123e6d874b50e773b76957581fbf879ced18de1fc871689e786d4d31",
+  "test_rows": 27173,
+  "removed_exact_train_test_overlap": 10,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP - Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH - Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "summary": [],
+  "details": {}
+}

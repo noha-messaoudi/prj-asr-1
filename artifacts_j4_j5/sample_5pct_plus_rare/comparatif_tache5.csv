@@ -1,0 +1,5 @@
+strategie,train_rows,n_features,precision_macro,recall_macro,f1_macro,train_time_s
+smote_rf,114370,78,0.9297,0.9269,0.9258,22.38
+baseline_rf,113243,78,0.9228,0.9138,0.917,20.94
+rus_rf,21695,78,0.8907,0.9432,0.9086,2.33
+class_weight_balanced,113243,78,0.8865,0.9246,0.9027,6.92

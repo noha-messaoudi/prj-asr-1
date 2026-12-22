@@ -1,0 +1,37 @@
+{
+  "source_dir": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare",
+  "files": {
+    "best_rf_smote_rf.joblib": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\best_rf_smote_rf.joblib",
+      "size_bytes": 25383585
+    },
+    "bilan_j4_j5.json": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\bilan_j4_j5.json",
+      "size_bytes": 1620
+    },
+    "comparatif_strategies_j4_j5.png": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\comparatif_strategies_j4_j5.png",
+      "size_bytes": 129391
+    },
+    "comparatif_tache5.csv": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\comparatif_tache5.csv",
+      "size_bytes": 282
+    },
+    "confusion_matrix_norm.png": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\confusion_matrix_norm.png",
+      "size_bytes": 186827
+    },
+    "confusion_zoom_bot_web.png": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\confusion_zoom_bot_web.png",
+      "size_bytes": 108830
+    },
+    "label_encoder.joblib": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\label_encoder.joblib",
+      "size_bytes": 705
+    },
+    "robust_scaler.joblib": {
+      "path": "C:\\Users\\pc\\Documents\\Projet-IDS\\artifacts_j4_j5\\sample_5pct_plus_rare\\robust_scaler.joblib",
+      "size_bytes": 3463
+    }
+  }
+}

@@ -1,0 +1,16 @@
+classe,dt_capped,mlp_nosmote,mlp_smote_fast,logreg_signedlog
+BENIGN,0.00625,0.007863,0.001613,0.024395
+Bot,0.000221,0.000258,0.003351,3.7e-05
+DDoS,0.0,0.0,0.0,7.7e-05
+DoS GoldenEye,0.000111,3.7e-05,0.000702,3.7e-05
+DoS Hulk,0.000551,0.001497,0.001457,0.00193
+DoS Slowhttptest,0.000184,0.000295,7.4e-05,0.000184
+DoS slowloris,3.7e-05,3.7e-05,0.000111,0.000111
+FTP - Patator,0.0,3.7e-05,7.4e-05,0.000295
+Heartbleed,0.0,0.0,0.0,0.0
+Infiltration,0.0,3.7e-05,0.000699,7.4e-05
+PortScan,0.000429,0.000468,0.000429,0.000896
+SSH - Patator,3.7e-05,0.000184,0.000258,3.7e-05
+Web Attack - Brute Force,0.000331,0.000221,0.00011,0.000221
+Web Attack - Sql Injection,0.000147,0.0,0.00011,0.0
+Web Attack - XSS,0.000184,0.0,0.000294,0.0
